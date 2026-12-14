@@ -1,0 +1,84 @@
+:root {
+    color-scheme: light;
+    font-family: system-ui, sans-serif;
+    color: #162f3b;
+    background: #eef4f4;
+    line-height: 1.5;
+}
+
+* { box-sizing: border-box; }
+
+body { margin: 0; }
+
+main {
+    max-width: 42rem;
+    margin-inline: auto;
+    padding: 1.5rem 1rem 3rem;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: .75rem;
+    margin-bottom: 1.4rem;
+}
+
+a, .enlace { color: #086359; }
+
+.marca { color: inherit; font-weight: 700; text-decoration: none; }
+
+.tarjeta {
+    padding: clamp(1.15rem, 5vw, 2.75rem);
+    background: #fff;
+    border: 1px solid #cddcdd;
+    border-radius: 1rem;
+}
+
+h1 { margin: 0 0 1.3rem; font-size: clamp(1.7rem, 5vw, 2.15rem); line-height: 1.15; }
+
+.usuario { margin-top: -.6rem; color: #4a5d63; }
+
+.campos, .fila { display: grid; gap: 1rem; }
+
+label { display: grid; gap: .35rem; font-weight: 600; }
+
+input:not([type="hidden"]) {
+    width: 100%;
+    min-width: 0;
+    padding: .65rem .75rem;
+    border: 1px solid #73878b;
+    border-radius: .45rem;
+    color: inherit;
+    background: #fff;
+    font: inherit;
+    font-weight: 400;
+}
+
+button {
+    min-height: 2.75rem;
+    padding: .55rem 1rem;
+    color: white;
+    background: #086359;
+    border: 1px solid transparent;
+    border-radius: .45rem;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.enlace { padding: 0; background: none; border: 0; text-decoration: underline; font-weight: 500; }
+
+:focus-visible { outline: 3px solid #0b8177; outline-offset: 3px; }
+
+.ayuda { color: #4a5d63; font-weight: 400; font-size: .875rem; }
+
+.aviso { margin: 0 0 1.25rem; padding: .7rem 1rem; border-radius: .4rem; }
+.exito { color: #12473b; background: #e1f5e9; }
+.errores { padding-left: 2rem; color: #792526; background: #fbe9e7; }
+.volver { display: inline-block; margin-top: 1rem; }
+
+@media (min-width: 35rem) {
+    .fila { grid-template-columns: 1fr 1fr; }
+    .campos button { justify-self: start; }
+}
