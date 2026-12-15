@@ -1,0 +1,13 @@
+dn: ou=usuarios,dc=proyecto,dc=lan
+objectClass: top
+objectClass: organizationalUnit
+ou: usuarios
+
+dn: uid=juan,ou=usuarios,dc=proyecto,dc=lan
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+uid: juan
+cn: Juan
+sn: Perez

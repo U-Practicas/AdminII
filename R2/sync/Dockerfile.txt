@@ -1,0 +1,14 @@
+FROM python:3-slim
+
+WORKDIR /app
+
+# Instalar dependencias del sistema para compilar python-ldap (si fuera necesario, pero ldap3 es puro Python)
+# Sin embargo, pymysql necesita gcc si no usamos binarios, pero python:3-slim ya trae lo básico.
+RUN apt-get update && apt-get install -y gcc && rm -rf /var/lib/apt/lists/*
+
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY sync.py .
+
+CMD ["python", "sync.py"]

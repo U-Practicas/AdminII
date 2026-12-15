@@ -1,0 +1,7 @@
+FROM vegardit/openldap
+
+# Copiar el archivo LDIF de inicialización (crea la OU y usuarios base)
+COPY bootstrap.ldif /container/service/slapd/assets/config/bootstrap/ldif/01-ou.ldif
+
+# Exponer el puerto internamente (sin publicarlo en el host)
+EXPOSE 389
