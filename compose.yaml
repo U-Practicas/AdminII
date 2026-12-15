@@ -1,0 +1,94 @@
+services:
+  db:
+    image: mariadb:10.11
+    container_name: proyecto_db
+    restart: unless-stopped
+    environment:
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:-RootPass2026!}
+      MARIADB_DATABASE: ${DB_NAME:-registro_db}
+      MARIADB_USER: ${DB_USER:-app_user}
+      MARIADB_PASSWORD: ${DB_PASSWORD:-AppPass2026!}
+    volumes:
+      - db_data:/var/lib/mysql
+      - ./db:/docker-entrypoint-initdb.d:ro
+    networks:
+      - backend_net
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+  ldap:
+    image: osixia/openldap:1.5.0
+    container_name: proyecto_ldap
+    restart: unless-stopped
+    environment:
+      LDAP_ORGANISATION: "Proyecto Lan"
+      LDAP_DOMAIN: "proyecto.lan"
+      LDAP_ADMIN_PASSWORD: ${LDAP_ADMIN_PASSWORD:-LdapAdmin2026!}
+    volumes:
+      - ldap_data:/var/lib/ldap
+      - ldap_config:/etc/ldap/slapd.d
+      - ./ldap:/container/service/slapd/assets/config/bootstrap/ldif/custom:ro
+    networks:
+      - backend_net
+  web:
+    build:
+      context: ./web
+    container_name: proyecto_web
+    restart: unless-stopped
+    ports:
+      - "192.168.50.1:80:80"
+    environment:
+      DB_HOST: db
+      DB_NAME: ${DB_NAME:-registro_db}
+      DB_USER: ${DB_USER:-app_user}
+      DB_PASSWORD: ${DB_PASSWORD:-AppPass2026!}
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - backend_net
+
+  sync:
+    build:
+      context: ./sync
+    container_name: proyecto_sync
+    restart: unless-stopped
+    environment:
+      DB_HOST: db
+      DB_NAME: ${DB_NAME:-registro_db}
+      DB_USER: ${DB_USER:-app_user}
+      DB_PASSWORD: ${DB_PASSWORD:-AppPass2026!}
+      LDAP_URI: ldap://ldap:389
+      LDAP_BASE_DN: dc=proyecto,dc=lan
+      LDAP_BIND_DN: cn=admin,dc=proyecto,dc=lan
+      LDAP_BIND_PASSWORD: ${LDAP_ADMIN_PASSWORD:-LdapAdmin2026!}
+      LOG_FILE: /srv/bitacora/usuarios.log
+    volumes:
+      - /srv/bitacora:/srv/bitacora:rw
+    depends_on:
+      db:
+        condition: service_healthy
+      ldap:
+        condition: service_started
+    networks:
+      - backend_net
+
+  dns:
+    image: dockurr/dnsmasq:latest
+    container_name: proyecto_dns
+    restart: unless-stopped
+    cap_add:
+      - NET_ADMIN
+    network_mode: host
+    volumes:
+      - ./dns/dnsmasq.conf:/etc/dnsmasq.conf:ro
+volumes:
+  db_data:
+  ldap_data:
+  ldap_config:
+
+networks:
+  backend_net:
+   driver: bridge
