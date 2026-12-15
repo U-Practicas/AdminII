@@ -1,0 +1,20 @@
+services:
+  sync:
+    build:
+      context: ./sync
+      dockerfile: Dockerfile
+    container_name: sync
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - /srv/bitacora:/srv/bitacora  # Monta la bitácora compartida vía NFS/host
+    depends_on:
+      - db
+      - ldap
+    networks:
+      - proyecto_net
+
+networks:
+  proyecto_net:
+    driver: bridge
