@@ -1,0 +1,24 @@
+2026-12-16T03:30:57.801800 - Encontrados 1 usuarios pendientes
+2026-12-16T03:30:57.805580 - Conectado a LDAP exitosamente
+2026-12-16T03:30:57.818743 - CREADO en LDAP: dsa.asd
+2026-12-16T03:30:57.823714 - Usuario dsa.asd marcado como sincronizado en DB
+2026-12-16T03:44:34.162059 - Encontrados 1 usuarios pendientes
+2026-12-16T03:44:34.175141 - Conectado a LDAP exitosamente
+2026-12-16T03:44:34.197741 - MODIFICADO en LDAP: mijail.mamani
+2026-12-16T03:44:34.205465 - Usuario mijail.mamani marcado como sincronizado en DB
+2026-12-16T04:00:34.681740 - Encontrados 1 usuarios pendientes
+2026-12-16T04:00:34.691446 - Conectado a LDAP exitosamente
+2026-12-16T04:00:34.703273 - CREADO en LDAP: sureal.test
+2026-12-16T04:00:34.716614 - Usuario sureal.test marcado como sincronizado en DB
+2026-12-16T06:59:26.139406 - Encontrados 1 usuarios pendientes
+2026-12-16T06:59:26.147624 - Conectado a LDAP exitosamente
+2026-12-16T06:59:26.170192 - CREADO en LDAP: erte.retyer
+2026-12-16T06:59:26.174847 - Usuario erte.retyer marcado como sincronizado en DB
+2026-12-16T07:02:37.029939 - Encontrados 1 usuarios pendientes
+2026-12-16T07:02:37.037055 - Conectado a LDAP exitosamente
+2026-12-16T07:02:37.061693 - CREADO en LDAP: final.tesy
+2026-12-16T07:02:37.068320 - Usuario final.tesy marcado como sincronizado en DB
+2026-12-16T07:03:27.323345 - Encontrados 1 usuarios pendientes
+2026-12-16T07:03:27.330713 - Conectado a LDAP exitosamente
+2026-12-16T07:03:27.348931 - MODIFICADO en LDAP: final.tesy
+2026-12-16T07:03:27.364586 - Usuario final.tesy marcado como sincronizado en DB
