@@ -1,0 +1,61 @@
+── VERIFICACIÓN: 2026-12-16 21:47:41 -04 ──
+[ configuración ]
+✅ compose + .env válidos
+✅ 5 contenedores arriba
+✅ db healthy
+✅ ldap healthy
+[ servicios del host ]
+✅ docker enabled
+✅ docker activo
+✅ nfs-server enabled
+✅ nfs-server activo
+✅ dnsmasq enabled
+✅ dnsmasq activo
+✅ proyecto-firewall enabled
+✅ proyecto-firewall activo
+✅ iptables.service enabled (respaldo)
+✅ httpd disabled
+✅ dhcpd4 disabled
+✅ dhcpd6 disabled
+✅ ufw disabled
+[ puertos ]
+✅ 8080 escuchando
+✅ 80 publicado
+✅ dnsmasq host en :53
+✅ :67 solo dnsmasq
+[ firewall ]
+✅ INPUT DROP
+✅ regla 80 en vivo
+✅ INPUT sin ufw
+✅ reglas guardadas en iptables.rules
+[ red ]
+✅ /etc/hosts resuelve
+✅ DNS → 172.20.0.3
+✅ DNS sale a internet
+✅ rango DHCP activo
+[ web ]
+✅ registro.proyecto.lan/ -> 200
+✅ registro.proyecto.lan:8080/ -> 200
+✅ es TU PHP (no httpd del host)
+[ datos ]
+✅ DB: 11 usuarios
+✅ 0 pendientes (todos sincronizado=1)
+✅ LDAP: 14 uids
+✅ bitacora tabla: 17 filas
+✅ usuarios.log con zona -0400
+✅ sync vivo
+[ NFS ]
+✅ NFS exportado
+✅ NFS solo lectura (Read-only)
+[ limpieza ]
+✅ dnsmasq.conf limpio
+✅ .env
+✅ .env.example
+✅ .gitignore
+✅ README.md
+✅ observar.sh
+✅ sync/requirements.txt
+✅ k8s-web.yaml
+✅ Dockerfile huérfano eliminado
+── RESULTADO: 49 OK / 0 FALLOS ──
+🎉 100% FUNCIONAL

@@ -1,0 +1,81 @@
+2026-12-16T03:30:57.801800 - Encontrados 1 usuarios pendientes
+2026-12-16T03:30:57.805580 - Conectado a LDAP exitosamente
+2026-12-16T03:30:57.818743 - CREADO en LDAP: dsa.asd
+2026-12-16T03:30:57.823714 - Usuario dsa.asd marcado como sincronizado en DB
+2026-12-16T03:44:34.162059 - Encontrados 1 usuarios pendientes
+2026-12-16T03:44:34.175141 - Conectado a LDAP exitosamente
+2026-12-16T03:44:34.197741 - MODIFICADO en LDAP: mijail.mamani
+2026-12-16T03:44:34.205465 - Usuario mijail.mamani marcado como sincronizado en DB
+2026-12-16T04:00:34.681740 - Encontrados 1 usuarios pendientes
+2026-12-16T04:00:34.691446 - Conectado a LDAP exitosamente
+2026-12-16T04:00:34.703273 - CREADO en LDAP: sureal.test
+2026-12-16T04:00:34.716614 - Usuario sureal.test marcado como sincronizado en DB
+2026-12-16T06:59:26.139406 - Encontrados 1 usuarios pendientes
+2026-12-16T06:59:26.147624 - Conectado a LDAP exitosamente
+2026-12-16T06:59:26.170192 - CREADO en LDAP: erte.retyer
+2026-12-16T06:59:26.174847 - Usuario erte.retyer marcado como sincronizado en DB
+2026-12-16T07:02:37.029939 - Encontrados 1 usuarios pendientes
+2026-12-16T07:02:37.037055 - Conectado a LDAP exitosamente
+2026-12-16T07:02:37.061693 - CREADO en LDAP: final.tesy
+2026-12-16T07:02:37.068320 - Usuario final.tesy marcado como sincronizado en DB
+2026-12-16T07:03:27.323345 - Encontrados 1 usuarios pendientes
+2026-12-16T07:03:27.330713 - Conectado a LDAP exitosamente
+2026-12-16T07:03:27.348931 - MODIFICADO en LDAP: final.tesy
+2026-12-16T07:03:27.364586 - Usuario final.tesy marcado como sincronizado en DB
+2026-12-16T23:47:02.211667 - Encontrados 1 usuarios pendientes
+2026-12-16T23:47:02.214966 - Conectado a LDAP exitosamente
+2026-12-16T23:47:02.223225 - CREADO en LDAP: prueba-uno.normal
+2026-12-16T23:47:02.226863 - Usuario prueba-uno.normal marcado como sincronizado en DB
+2026-12-16T23:47:52.708473 - Encontrados 1 usuarios pendientes
+2026-12-16T23:47:52.710956 - Conectado a LDAP exitosamente
+2026-12-16T23:47:52.718632 - MODIFICADO en LDAP: prueba-uno.normal
+2026-12-16T23:47:52.726074 - Usuario prueba-uno.normal marcado como sincronizado en DB
+2026-12-17T00:17:51.837953 - Encontrados 1 usuarios pendientes
+2026-12-17T00:17:51.843785 - Conectado a LDAP exitosamente
+2026-12-17T00:17:51.864576 - CREADO en LDAP: jose-script-alert-1-script-nandu.o-brien-x-b-y-b
+2026-12-17T00:17:51.883525 - Usuario jose-script-alert-1-script-nandu.o-brien-x-b-y-b marcado como sincronizado en DB
+2026-12-17T00:20:03.115929 - Encontrados 1 usuarios pendientes
+2026-12-17T00:20:03.122208 - Conectado a LDAP exitosamente
+2026-12-17T00:20:03.136888 - CREADO en LDAP: prueba-uno.normal2
+2026-12-17T00:20:03.143350 - Usuario prueba-uno.normal2 marcado como sincronizado en DB
+2026-12-17T00:24:17.481711 - Encontrados 1 usuarios pendientes
+2026-12-17T00:24:17.485451 - Conectado a LDAP exitosamente
+2026-12-17T00:24:17.501429 - MODIFICADO en LDAP: sureal.test
+2026-12-17T00:24:17.506669 - Usuario sureal.test marcado como sincronizado en DB
+2026-12-17T00:30:41.654411 - Encontrados 1 usuarios pendientes
+2026-12-17T00:30:41.657338 - Conectado a LDAP exitosamente
+2026-12-17T00:30:41.668518 - CREADO en LDAP: cola.sync
+2026-12-17T00:30:41.677895 - Usuario cola.sync marcado como sincronizado en DB
+2026-12-17T00:32:32.049458 - Encontrados 1 usuarios pendientes
+2026-12-17T00:32:32.945229 - Intento LDAP 1/5 falló: invalid server address
+2026-12-17T00:32:38.962930 - Intento LDAP 2/5 falló: invalid server address
+2026-12-17T00:33:08.360181 - Intento LDAP 3/5 falló: invalid server address
+2026-12-17T00:33:14.386309 - Intento LDAP 4/5 falló: invalid server address
+2026-12-17T00:33:20.381454 - Intento LDAP 5/5 falló: invalid server address
+2026-12-17T00:33:25.389290 - ERROR: No se pudo conectar a LDAP después de 5 intentos
+2026-12-17T00:33:35.408846 - Encontrados 1 usuarios pendientes
+2026-12-17T00:33:36.279910 - Intento LDAP 1/5 falló: invalid server address
+2026-12-17T00:33:42.275831 - Intento LDAP 2/5 falló: invalid server address
+2026-12-17T00:33:47.279346 - Conectado a LDAP exitosamente
+2026-12-17T00:33:47.293285 - CREADO en LDAP: caido.ldap
+2026-12-17T00:33:47.299271 - Usuario caido.ldap marcado como sincronizado en DB
+2026-12-17T00:37:29.842557 - Encontrados 1 usuarios pendientes
+2026-12-17T00:37:29.854054 - Conectado a LDAP exitosamente
+2026-12-17T00:37:29.872883 - CREADO en LDAP: nfs.down
+2026-12-17T00:37:29.896101 - Usuario nfs.down marcado como sincronizado en DB
+2026-12-17T00:42:53.133467 - Encontrados 1 usuarios pendientes
+2026-12-17T00:42:53.137561 - Conectado a LDAP exitosamente
+2026-12-17T00:42:53.147228 - CREADO en LDAP: carrera.test
+2026-12-17T00:42:53.151514 - Usuario carrera.test marcado como sincronizado en DB
+2026-12-17T00:43:52.446687 - Encontrados 1 usuarios pendientes
+2026-12-17T00:43:52.450367 - Conectado a LDAP exitosamente
+2026-12-17T00:43:52.460634 - MODIFICADO en LDAP: carrera.test
+2026-12-17T00:43:52.466707 - Usuario carrera.test marcado como sincronizado en DB
+2026-12-17T01:25:22.596206 - Encontrados 1 usuarios pendientes
+2026-12-17T01:25:22.601469 - Conectado a LDAP exitosamente
+2026-12-17T01:25:22.619586 - CREADO en LDAP: post.reinicio
+2026-12-17T01:25:22.623582 - Usuario post.reinicio marcado como sincronizado en DB
+2026-12-17T01:53:37.270683 - Encontrados 1 usuarios pendientes
+2026-12-17T01:53:37.275249 - Conectado a LDAP exitosamente
+2026-12-17T01:53:37.287780 - CREADO en LDAP: ssad.dsa
+2026-12-17T01:53:37.292150 - Usuario ssad.dsa marcado como sincronizado en DB
